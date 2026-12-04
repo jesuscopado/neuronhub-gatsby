@@ -2,6 +2,7 @@
 title: It is a match
 author: Juan García Ruiz
 date: '2026-12-04'
+secret: true
 excerpt: "\U0001F1EA\U0001F1F8 \U0001F1EC\U0001F1E7 | Neurons connect with each other for several reasons, and whether a connection is formed and stabilized depends on how well the two neurons match."
 hero: images/rain-steam-speed.jpg
 ---
